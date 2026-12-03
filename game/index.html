@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordfall — catch the letters, spell the word</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b1d; min-height: 100vh; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; width: min(1280px, 100vw); height: auto; image-rendering: auto; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module">
+import { boot } from './src/main.js';
+boot(document.getElementById('game'));
+</script>
+</body>
+</html>
